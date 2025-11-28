@@ -1,0 +1,27 @@
+{
+  "doctor_id": "dr_001",
+  "working_hours": {
+    "mon": ["09:00", "17:00"],
+    "tue": ["09:00", "17:00"],
+    "wed": ["09:00", "17:00"],
+    "thu": ["09:00", "17:00"],
+    "fri": ["09:00", "17:00"]
+  },
+  "existing_appointments": [
+    {
+      "date": "2025-12-01",
+      "start_time": "09:30",
+      "end_time": "10:00",
+      "appointment_type": "consultation",
+      "patient": { "name": "Alice" }
+    }
+  ],
+  "appointment_durations": {
+    "consultation": 30,
+    "followup": 15,
+    "physical": 45,
+    "specialist": 60
+  },
+  "slot_interval_minutes": 15,
+  "timezone": "America/New_York"
+}
